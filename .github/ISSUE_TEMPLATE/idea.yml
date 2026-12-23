@@ -2,6 +2,9 @@ name: Proposal or idea
 description: Something is missing or could be better
 labels: [idea]
 body:
+  - type: markdown
+    attributes:
+      value: An idea is not commissioned. It is implemented only on the maintainer's word.
   - type: textarea
     attributes:
       label: What is missing, and what for?
