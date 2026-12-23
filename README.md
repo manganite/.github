@@ -28,6 +28,7 @@ A repository with its own templates or rules keeps those.
 | Changes per version | `CHANGELOG.md` |
 
 No TODO, STATUS or BACKLOG files. One pull request, one item.
+An issue labelled `idea` is not commissioned: it is implemented only on the maintainer's word.
 
 ## AGENTS.md and GUIDE.md
 
