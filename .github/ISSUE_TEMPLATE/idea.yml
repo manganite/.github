@@ -1,0 +1,13 @@
+name: Proposal or idea
+description: Something is missing or could be better
+labels: [idea]
+body:
+  - type: textarea
+    attributes:
+      label: What is missing, and what for?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Trigger
+      description: If deferred - when is it taken up again?

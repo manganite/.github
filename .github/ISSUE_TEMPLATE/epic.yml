@@ -1,0 +1,20 @@
+name: Epic
+description: Larger piece of work with phases
+labels: [epic]
+body:
+  - type: textarea
+    attributes:
+      label: Goal
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Phases and acceptance criteria
+      value: |
+        ### Phase 1
+        - [ ] Item - done when …
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Out of scope
