@@ -30,6 +30,30 @@ A repository with its own templates or rules keeps those.
 No TODO, STATUS or BACKLOG files. One pull request, one item.
 An issue labelled `idea` is not commissioned: it is implemented only on the maintainer's word.
 
+## Way of working
+
+- Ask when something is unclear; say so when you do not know.
+- A question that would change the plan, a rule or a convention goes to the maintainer with options
+  and a recommendation.
+- Never commit to `main`: a branch, then a pull request.
+- Merging, releases, tags and publishing only on the maintainer's OK.
+- A new runtime dependency only with the maintainer's consent.
+- Public repositories: nothing private; commit with the GitHub noreply address.
+
+## Review before a pull request is handed over
+
+When in doubt, the higher tier. Each repository names in its `AGENTS.md` what is "thorough" there.
+
+| Tier | What | Check |
+|---|---|---|
+| None | typos, wording, dependency patches | CI only |
+| Normal | code, features, fixes | one review of the diff (`/code-review medium` in Claude Code) |
+| Thorough | computed results, public API, rules, release and deployment, deleting or moving content | an independent agent given only repository, branch and purpose, or `/code-review high` |
+
+The change is reviewed, not the project (`git diff main...HEAD`): reading around it is fine, findings
+are only about what it causes or breaks. A follow-up review starts at the last reviewed commit, noted
+in the pull request. What was already there becomes an issue. Full audits only on request.
+
 ## AGENTS.md and GUIDE.md
 
 - `AGENTS.md` is the source of the project rules; `CLAUDE.md` contains `@AGENTS.md`. No symlink.

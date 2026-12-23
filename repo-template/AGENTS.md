@@ -20,3 +20,9 @@
 - An issue labelled `idea` is not commissioned: implement it only on the maintainer's word.
 - One PR, one item. A PR that changes a rule changes this file too.
 - A question that would change the plan or a rule goes to the maintainer with options and a recommendation.
+- Never commit to `main`. Merging, releases and publishing only on the maintainer's OK.
+- A new runtime dependency only with the maintainer's consent.
+
+## Review
+Tiers: none (CI only), normal (review of the diff), thorough (independent agent); review the change
+only. Thorough here: <paths or kinds of change, e.g. computed results, public API, rules, deployment>.
